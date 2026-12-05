@@ -52,26 +52,26 @@ Certifique-se de ter instalado na sua máquina:
 
 ### Passo a passo
 
-1. **Clone o repositório:**
+1. **Clone o repositório:**  
    ```bash
    git clone https://github.com/umfrancisco/banking-system-backend
    cd banking-system-backend
    ```
 
-2. **Faça a compilação das dependencias:**
+2. **Faça a compilação das dependencias:**  
    ```bash
    mvn clean package
    ```
 
-3. **Baixe a imagem do banco de dados MySQL com Docker**
+3. **Baixe a imagem do banco de dados MySQL com Docker**  
 ``bash
 docker compose up
 `` 
 
-4. **Em src/main/resources, faça as seguintes alterações**
+4. **Em src/main/resources, faça as seguintes alterações**  
 Selecione as configurações do MySQL e comente as do H2.  
 
-5. **Execute a aplicação:**
+5. **Execute a aplicação:**  
    ```bash
    java -jar target/banking-system-api-0.0.1-SNAPSHOT.jar
    ```
