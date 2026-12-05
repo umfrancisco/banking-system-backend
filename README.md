@@ -69,7 +69,9 @@ Certifique-se de ter instalado na sua máquina:
    ```
 
 4. **Em src/main/resources, faça as seguintes alterações**  
+   ```bash
    Selecione as configurações do MySQL e comente as do H2.  
+   ```
 
 5. **Execute a aplicação:**  
    ```bash
