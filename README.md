@@ -64,12 +64,12 @@ Certifique-se de ter instalado na sua máquina:
    ```
 
 3. **Baixe a imagem do banco de dados MySQL com Docker**  
-``bash
-docker compose up
-`` 
+   ```bash
+   docker compose up
+   ```
 
 4. **Em src/main/resources, faça as seguintes alterações**  
-Selecione as configurações do MySQL e comente as do H2.  
+   Selecione as configurações do MySQL e comente as do H2.  
 
 5. **Execute a aplicação:**  
    ```bash
