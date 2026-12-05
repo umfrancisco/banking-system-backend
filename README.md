@@ -63,12 +63,12 @@ Certifique-se de ter instalado na sua máquina:
    mvn clean package
    ```
 
-3. **Baixe a imagem do banco de dados MySQL com Docker**  
+3. **Baixe a imagem do banco de dados MySQL com Docker:**  
    ```bash
    docker compose up
    ```
 
-4. **Em src/main/resources, faça as seguintes alterações**  
+4. **Em src/main/resources, faça as seguintes alterações:**  
    ```bash
    Selecione as configurações do MySQL e comente as do H2.  
    ```
