@@ -1,67 +1,88 @@
-## Banking System API: Java, Spring Boot, MySQL, Docker
+# Banking System API - Java, Spring Boot, MySQL, Docker
 
-API REST desenvolvida com **Spring Boot**, utilizando **MySQL** como banco de dados e **Docker** para containerização da aplicação. O projeto simula uma estrutura bancária simples, com gerenciamento de clientes e contas, servindo como base para estudos de arquitetura backend, organização de camadas e integração com banco de dados.  
+> Desenvolvimento de uma API RESTful para um sistema bancário, utilizando Java e Spring Boot no desenvolvimento do backend, MySQL para gerenciamento e persistência de dados e Docker para containerização. O projeto tem como objetivo implementar funcionalidades e operações bancárias, aplicando conceitos de arquitetura de software, organização de código e boas práticas de desenvolvimento.
 
-#### Tecnologias usadas no projeto:
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](#licença)
+[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow.svg)](#status-do-projeto)
+<!-- Opcional: adicione badges de build, testes ou deploy -->
+
+---
+
+## 📸 Demonstração
+
+<!-- Substitua por um GIF curto, captura de tela ou vídeo demonstrando o fluxo principal -->
+![Demonstração do projeto](./demo.gif)
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+**Backend:**
 - JDK 17
-- Maven
 - Spring Boot 4
 - Spring Data JPA
+
+**Banco de Dados & Infraestrutura:**
 - MySQL
-- Docker
+- Docker Compose
 
-#### Features:
+---
 
-| Endpoint | Objetivo | 
-| --- | --- |
-| GET /customers | Lista todos os clientes |
-| POST /customers | Cria um novo cliente |
-| GET /accounts | Lista todas as contas |
-| POST /accounts | Cria uma nova conta |
+## 🏗️ Arquitetura e Decisões Técnicas
 
-## Como rodar o projeto com Docker
-
-#### 1. Clonar o repositório
-
-```bash
-git clone https://github.com/umfrancisco/banking-system-backend.git
-cd banking-system-backend
+```text
+src/
+├── controller/   # Recebe requisições HTTP, traduz parâmetros/corpo em objetos Java
+├── service/      # Concentra as regras de negócio e converte entre DTOs e entidades
+├── repository/   # Abstrai o acesso ao banco de dados, entrega operações CRUD e paginação prontas
+├── dto/          # Define exatamente quais dados entram na API (request) e quais saem (response)
+└── model/        # Representa os conceitos e dados centrais do sistema
 ```
 
-#### 2. Subir os containers
+---
 
-```bash
-docker compose up
-```
+## 🚀 Como Executar Localmente
 
-A aplicação estará disponível em:
+### Pré-requisitos
 
-```
-http://localhost:8080
-```
+Certifique-se de ter instalado na sua máquina:
+- Apache Maven `3.8.7+`
+- JDK `17+`
+- Docker `29.10.1+`
 
-## Configuração do banco de dados
+### Passo a passo
 
-O projeto utiliza MySQL via Docker. As configurações padrão podem ser encontradas no arquivo:
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/umfrancisco/banking-system-backend
+   cd banking-system-backend
+   ```
 
-```
-application.properties
-```
+3. **Faça a compilação das dependencias:**
+   ```bash
+   mvn clean package
+   ```
 
-Exemplo:
+4. **Execute a aplicação:**
+   ```bash
+   java -jar target/banking-system-api-0.0.1-SNAPSHOT.jar
+   ```
 
-```properties
-spring.datasource.url=jdbc:mysql://mysql:3306/bankdb
-spring.datasource.username=root
-spring.datasource.password=root
-```
+A aplicação estará disponível em `http://localhost:8080`  
+E os endpoints com Swagger em `http://localhost:8080/swagger-ui/index.html`
 
-## Objetivo do projeto
+---
 
-Este projeto foi desenvolvido com foco em aprendizado prático de:
+## 📄 Licença
 
-- Construção de APIs REST com Spring Boot
-- Integração com banco de dados relacional
-- Uso de Docker para padronização de ambiente
-- Organização de código em camadas
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 
+---
+
+## 👤 Autor
+
+**Seu Nome**
+- GitHub: [@umfrancisco](https://github.com/umfrancisco)
+- LinkedIn: [linkedin.com/in/francisco-guitler](https://www.linkedin.com/in/francisco-guitler/)
+
+---
